@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.2
+
+- First release from this repository. Package links now point here. No change to how the library behaves.
+
 ## 0.1.1
 
 - Package description and keywords reworded for registry search.
