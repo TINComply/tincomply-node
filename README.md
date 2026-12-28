@@ -1,4 +1,4 @@
-<p align="center"><a href="https://github.com/TINComply/tincomply-api-examples"><img src="https://raw.githubusercontent.com/TINComply/tincomply-api-examples/main/assets/header.svg?v=2" alt="TIN Comply API client libraries" width="100%"></a></p>
+<p align="center"><a href="https://www.tincomply.com/help-center/api"><img src="https://raw.githubusercontent.com/TINComply/tincomply-node/main/assets/header.svg" alt="TIN Comply JavaScript library: IRS TIN matching, EIN lookup, sanctions screening and address validation" width="100%"></a></p>
 
 <p align="center">
   <a href="https://www.npmjs.com/package/tincomply"><img src="https://img.shields.io/npm/v/tincomply?label=npm&color=008496&logo=npm" alt="npm version"></a>
@@ -6,7 +6,7 @@
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-29D96B" alt="MIT license"></a>
 </p>
 
-# tincomply
+# TIN Comply for JavaScript and TypeScript
 
 Official JavaScript and TypeScript client for the [TIN Comply API](https://www.tincomply.com/help-center/api): IRS TIN and name matching, EIN lookup, sanctions and watchlist screening, address validation, and provider and carrier checks.
 
@@ -52,6 +52,17 @@ Pass the key yourself with `new TinComply({ apiKey })`. Every method returns a p
 | `waitForResult(responseOrId, { timeout })` | Wait for a result that was not ready |
 | `status()`, `serviceStatus(service)` | Service status, no key needed |
 
+## Several services in one check
+
+A call to `validate` uses one check, whether it runs one service or several.
+
+```js
+const response = await client.validate(
+  { tin: "13-0871985", name: "International Business Machines Corp" },
+  ["irs-tin-name-matching", "list-sanctions"],
+);
+```
+
 ## Results that are not ready
 
 When an upstream source such as the IRS is unavailable, a result has `completed: false` and TIN Comply retries it.
@@ -95,9 +106,13 @@ npx tincomply status
 npx tincomply --help
 ```
 
-## More
+## Tests
 
-MIT license.
+```sh
+node --test
+```
+
+The tests run against a local stub server and never call the real API.
 
 ## Other languages
 

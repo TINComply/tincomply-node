@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 400" role="img" aria-label="TIN Comply JavaScript library">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0f172a"/><stop offset="1" stop-color="#0b3540"/></linearGradient>
+    <radialGradient id="glow" cx="0.85" cy="0.1" r="0.7"><stop offset="0" stop-color="#008496" stop-opacity="0.45"/><stop offset="1" stop-color="#008496" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="1280" height="400" rx="20" fill="url(#bg)"/>
+  <rect width="1280" height="400" rx="20" fill="url(#glow)"/>
+  <svg viewBox="0 0 170 110" x="64" y="60" width="84" height="54">
+    <rect x="5" y="5" width="161.7" height="100" rx="12" stroke-width="4" stroke="#2bb6c6" fill="none"/>
+    <g fill="none" stroke-width="7" stroke-linecap="round">
+      <line x1="20" y1="25" x2="75" y2="25" stroke="#29D96B"/><line x1="20" y1="45" x2="75" y2="45" stroke="#29D96B"/>
+      <line x1="20" y1="65" x2="75" y2="65" stroke="#E4573D"/><line x1="20" y1="85" x2="75" y2="85" stroke="#29D96B"/>
+    </g>
+    <g fill="none" stroke="#2bb6c6" stroke-width="4" stroke-linecap="round">
+      <circle cx="120" cy="40" r="15"/><path d="M 90 85 C 90 45 150 45 150 85"/><line x1="90" y1="85" x2="150" y2="85"/>
+    </g>
+  </svg>
+  <text x="164" y="103" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="44" font-weight="700" fill="#ffffff" style="font-variant-caps: small-caps">TIN Comply</text>
+  <text x="64" y="190" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="40" font-weight="700" fill="#ffffff">JavaScript library</text>
+  <text x="64" y="232" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="20" fill="#cbd5e1">IRS TIN matching, EIN lookup, sanctions screening,</text>
+  <text x="64" y="260" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="20" fill="#cbd5e1">address validation and more, in a few lines of code.</text>
+  <rect x="64" y="304" width="204" height="34" rx="17" fill="#ffffff" fill-opacity="0.07" stroke="#ffffff" stroke-opacity="0.18"/><text x="166.0" y="326" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13.5" font-weight="600" fill="#86efac">npm install tincomply</text>
+  <rect x="276" y="304" width="144" height="34" rx="17" fill="#ffffff" fill-opacity="0.07" stroke="#ffffff" stroke-opacity="0.18"/><text x="348.0" y="326" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#e2e8f0">No dependencies</text>
+  <rect x="428" y="304" width="151" height="34" rx="17" fill="#ffffff" fill-opacity="0.07" stroke="#ffffff" stroke-opacity="0.18"/><text x="503.5" y="326" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#e2e8f0">TypeScript types</text>
+  <rect x="700" y="52" width="516" height="296" rx="14" fill="#020617" fill-opacity="0.72" stroke="#ffffff" stroke-opacity="0.14"/>
+  <circle cx="726" cy="78" r="6" fill="#E4573D"/><circle cx="746" cy="78" r="6" fill="#f5b83d"/><circle cx="766" cy="78" r="6" fill="#29D96B"/>
+  <text x="1192" y="83" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#64748b">example.mjs</text>
+  <text x="726" y="124" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" xml:space="preserve"><tspan fill="#7dd3fc">import</tspan><tspan fill="#e2e8f0"> { TinComply } </tspan><tspan fill="#7dd3fc">from</tspan><tspan fill="#e2e8f0"> </tspan><tspan fill="#86efac">"tincomply"</tspan><tspan fill="#e2e8f0">;</tspan></text>
+  <text x="726" y="147" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" xml:space="preserve"></text>
+  <text x="726" y="170" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" xml:space="preserve"><tspan fill="#7dd3fc">const</tspan><tspan fill="#e2e8f0"> client = </tspan><tspan fill="#7dd3fc">new</tspan><tspan fill="#e2e8f0"> TinComply();</tspan></text>
+  <text x="726" y="193" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" xml:space="preserve"><tspan fill="#7dd3fc">const</tspan><tspan fill="#e2e8f0"> response = </tspan><tspan fill="#7dd3fc">await</tspan><tspan fill="#e2e8f0"> client.tinMatch(</tspan></text>
+  <text x="726" y="216" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" xml:space="preserve"><tspan fill="#e2e8f0">  </tspan><tspan fill="#86efac">"13-0871985"</tspan><tspan fill="#e2e8f0">,</tspan></text>
+  <text x="726" y="239" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" xml:space="preserve"><tspan fill="#e2e8f0">  </tspan><tspan fill="#86efac">"International Business Machines Corp"</tspan><tspan fill="#e2e8f0">,</tspan></text>
+  <text x="726" y="262" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" xml:space="preserve"><tspan fill="#e2e8f0">);</tspan></text>
+  <text x="726" y="285" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" xml:space="preserve"></text>
+  <text x="726" y="308" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" xml:space="preserve"><tspan fill="#64748b">// TIN and Name combination matches</tspan></text>
+  <text x="726" y="331" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="15" xml:space="preserve"><tspan fill="#64748b">// IRS EIN records</tspan></text>
+</svg>
