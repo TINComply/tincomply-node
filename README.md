@@ -1,3 +1,5 @@
+<p align="center"><a href="https://github.com/TINComply/tincomply"><img src="https://raw.githubusercontent.com/TINComply/tincomply/main/assets/header.svg" alt="TIN Comply API client libraries" width="100%"></a></p>
+
 # tincomply
 
 Official JavaScript and TypeScript client for the [TIN Comply API](https://www.tincomply.com/help-center/api): IRS TIN and name matching, EIN lookup, sanctions and watchlist screening, address validation, and provider and carrier checks.
