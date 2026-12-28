@@ -1,5 +1,11 @@
 <p align="center"><a href="https://github.com/TINComply/tincomply"><img src="https://raw.githubusercontent.com/TINComply/tincomply/main/assets/header.svg?v=2" alt="TIN Comply API client libraries" width="100%"></a></p>
 
+<p align="center">
+  <a href="https://www.npmjs.com/package/tincomply"><img src="https://img.shields.io/npm/v/tincomply?label=npm&color=008496&logo=npm" alt="npm version"></a>
+  <a href="https://github.com/TINComply/tincomply-node/actions/workflows/tests.yml"><img src="https://github.com/TINComply/tincomply-node/actions/workflows/tests.yml/badge.svg" alt="Tests"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-29D96B" alt="MIT license"></a>
+</p>
+
 # tincomply
 
 Official JavaScript and TypeScript client for the [TIN Comply API](https://www.tincomply.com/help-center/api): IRS TIN and name matching, EIN lookup, sanctions and watchlist screening, address validation, and provider and carrier checks.
@@ -91,6 +97,28 @@ npx tincomply --help
 
 ## More
 
-Source, examples in other languages and the OpenAPI description: https://github.com/TINComply/tincomply
-
 MIT license.
+
+## Other languages
+
+| Language | Repository | Install |
+|---|---|---|
+| Python | [tincomply-python](https://github.com/TINComply/tincomply-python) | `pip install tincomply` |
+| .NET | [tincomply-dotnet](https://github.com/TINComply/tincomply-dotnet) | `dotnet add package TinComply` |
+| Java | [tincomply-java](https://github.com/TINComply/tincomply-java) | `com.tincomply:tincomply` |
+| Go | [tincomply-go](https://github.com/TINComply/tincomply-go) | `go get github.com/TINComply/tincomply-go` |
+| PHP | [tincomply-php](https://github.com/TINComply/tincomply-php) | `composer require tincomply/tincomply` |
+
+Examples in ten languages, recipes for complete tasks and the OpenAPI description are in [TINComply/tincomply](https://github.com/TINComply/tincomply).
+
+## Help
+
+- API reference: https://www.tincomply.com/help-center/api
+- Get an API key: https://www.tincomply.com/signup
+- Service status: https://www.tincomply.com/status
+- Questions: dev@tincomply.com
+- Bugs in this library: [open an issue](https://github.com/TINComply/tincomply-node/issues)
+
+## License
+
+[MIT](LICENSE)

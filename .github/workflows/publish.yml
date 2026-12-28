@@ -1,0 +1,35 @@
+name: Publish
+
+# Publishes the package to npm with trusted publishing (no stored token) when a GitHub release is published, or when run by hand.
+# A version that is already published is skipped, so a run can be repeated safely.
+
+on:
+  release:
+    types: [published]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  npm:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      id-token: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          registry-url: https://registry.npmjs.org
+      - name: Test and publish
+        run: |
+          npm install -g npm@latest
+          node --test
+          VERSION=$(node -p "require('./package.json').version")
+          if npm view "tincomply@$VERSION" version >/dev/null 2>&1; then
+            echo "tincomply $VERSION is already on npm; nothing to publish."
+          else
+            npm publish --access public
+          fi
