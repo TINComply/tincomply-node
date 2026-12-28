@@ -1,4 +1,4 @@
-<p align="center"><a href="https://github.com/TINComply/tincomply"><img src="https://raw.githubusercontent.com/TINComply/tincomply/main/assets/header.svg?v=2" alt="TIN Comply API client libraries" width="100%"></a></p>
+<p align="center"><a href="https://github.com/TINComply/tincomply-api-examples"><img src="https://raw.githubusercontent.com/TINComply/tincomply-api-examples/main/assets/header.svg?v=2" alt="TIN Comply API client libraries" width="100%"></a></p>
 
 <p align="center">
   <a href="https://www.npmjs.com/package/tincomply"><img src="https://img.shields.io/npm/v/tincomply?label=npm&color=008496&logo=npm" alt="npm version"></a>
@@ -109,7 +109,7 @@ MIT license.
 | Go | [tincomply-go](https://github.com/TINComply/tincomply-go) | `go get github.com/TINComply/tincomply-go` |
 | PHP | [tincomply-php](https://github.com/TINComply/tincomply-php) | `composer require tincomply/tincomply` |
 
-Examples in ten languages, recipes for complete tasks and the OpenAPI description are in [TINComply/tincomply](https://github.com/TINComply/tincomply).
+Examples in ten languages, recipes for complete tasks and the OpenAPI description are in [TINComply/tincomply-api-examples](https://github.com/TINComply/tincomply-api-examples).
 
 ## Help
 

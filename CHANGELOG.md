@@ -12,4 +12,4 @@
 
 - First release.
 
-This library moved to its own repository after 0.1.1. Earlier history is in [TINComply/tincomply](https://github.com/TINComply/tincomply).
+This library moved to its own repository after 0.1.1. Earlier history is in [TINComply/tincomply-api-examples](https://github.com/TINComply/tincomply-api-examples).
