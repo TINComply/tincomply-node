@@ -1,8 +1,8 @@
 {
   "name": "tincomply",
   "version": "0.1.0",
-  "description": "Official JavaScript and TypeScript client for the TIN Comply API: IRS TIN matching, EIN lookup, sanctions screening, address validation and more.",
-  "keywords": ["tin matching", "irs", "ein lookup", "ofac", "sanctions screening", "w-9", "1099", "vendor validation", "compliance"],
+  "description": "IRS TIN matching and TIN verification, EIN lookup, OFAC sanctions screening and address validation. Official TIN Comply API client for JavaScript and TypeScript.",
+  "keywords": ["irs tin matching", "tin matching", "tin verification", "ein verification", "irs", "ein lookup", "ofac", "ofac screening", "sanctions screening", "kyb", "w-9", "w-9 validation", "1099", "b-notice", "npi lookup", "carrier verification", "vendor onboarding", "vendor validation", "compliance"],
   "homepage": "https://www.tincomply.com/help-center/api",
   "bugs": { "url": "https://github.com/TINComply/tincomply/issues" },
   "repository": { "type": "git", "url": "git+https://github.com/TINComply/tincomply.git", "directory": "js" },
