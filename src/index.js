@@ -1,7 +1,7 @@
 // Official JavaScript client for the TIN Comply API. No dependencies: uses the built-in fetch
 // of Node 18+, Deno, Bun and browsers. Docs: https://www.tincomply.com/help-center/api
 
-export const VERSION = "0.1.0";
+export const VERSION = "0.1.1";
 export const DEFAULT_BASE_URL = "https://www.tincomply.com/api/v1";
 
 /** The service identifiers accepted in requestedServices and in /status/{service}. */
