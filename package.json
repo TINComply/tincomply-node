@@ -1,0 +1,22 @@
+{
+  "name": "tincomply",
+  "version": "0.1.0",
+  "description": "Official JavaScript and TypeScript client for the TIN Comply API: IRS TIN matching, EIN lookup, sanctions screening, address validation and more.",
+  "keywords": ["tin matching", "irs", "ein lookup", "ofac", "sanctions screening", "w-9", "1099", "vendor validation", "compliance"],
+  "homepage": "https://www.tincomply.com/help-center/api",
+  "bugs": { "url": "https://github.com/TINComply/tincomply/issues" },
+  "repository": { "type": "git", "url": "git+https://github.com/TINComply/tincomply.git", "directory": "js" },
+  "license": "MIT",
+  "author": "TIN Comply <dev@tincomply.com> (https://www.tincomply.com/)",
+  "type": "module",
+  "exports": {
+    ".": { "types": "./src/index.d.ts", "default": "./src/index.js" }
+  },
+  "main": "./src/index.js",
+  "types": "./src/index.d.ts",
+  "bin": { "tincomply": "bin/tincomply.js" },
+  "files": ["src", "bin", "README.md", "LICENSE"],
+  "sideEffects": false,
+  "engines": { "node": ">=18" },
+  "scripts": { "test": "node --test" }
+}
